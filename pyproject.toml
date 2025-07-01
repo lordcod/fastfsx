@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 packages = [
-    { include = "fasfsx" }
+    { include = "fastfsx" }
 ]
 
 [tool.poetry.dependencies]
