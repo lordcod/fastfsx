@@ -1,6 +1,6 @@
 from pathlib import Path
 from fastapi import APIRouter
-from .builder import build_router_tree
+from .builder import RouterBuilder
 
 
 class FileRouter:
@@ -8,4 +8,5 @@ class FileRouter:
         self.pages_dir = Path(pages_dir).resolve()
 
     def build(self) -> APIRouter:
-        return build_router_tree(self.pages_dir)
+        builder = RouterBuilder(self.pages_dir)
+        return builder.build()
